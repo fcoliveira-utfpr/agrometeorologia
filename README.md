@@ -233,7 +233,7 @@ Duas ferramentas complementares, também do autor, dão suporte aos cálculos e 
 
 ## 📝 Como citar
 
-> OLIVEIRA, Fabrício Correia de. **Agrometeorologia**: v. 1.0. Zenodo, 2026. DOI: [10.5281/zenodo.19342886](https://doi.org/10.5281/zenodo.19342886).
+> OLIVEIRA, Fabrício Correia de. **Agrometeorologia**: agrometeorologia_dados. v. 1.0. Zenodo, 2026. DOI: [10.5281/zenodo.19342886](https://doi.org/10.5281/zenodo.19342886).
 
 Conteúdo licenciado sob [Creative Commons Atribuição 4.0 Internacional (CC BY 4.0)](LICENSE.md).
 
